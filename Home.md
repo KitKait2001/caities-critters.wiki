@@ -17,7 +17,7 @@ _Muffles:_ https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Mu
 
 _Netherling:_
 
-_Fungi:_
+_Fungi:_ https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Fungi
 
 _Cacti:_
 
