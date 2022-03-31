@@ -15,7 +15,7 @@ _Furis and Yetis:_ https://github.com/KitKait2001/caities-critters/wiki/All-Abou
 
 _Muffles:_ https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Muffles
 
-_Netherling:_
+_Netherling:_ https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Netherlings
 
 _Fungi:_ https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Fungi
 
