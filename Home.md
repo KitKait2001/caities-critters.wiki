@@ -7,20 +7,20 @@ Here you can find information all about the Caitie's Critters Mod!
 
 **Info about the Critters:**
 
-Bungles: https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Bungles
+_Bungles:_ https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Bungles
 
-Antians: https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Antians
+_Antians:_ https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Antians
 
-Furis and Yetis: https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Furis
+_Furis and Yetis:_ https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Furis
 
-Muffles:
+_Muffles:_ https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Muffles
 
-Netherling:
+_Netherling:_
 
-Fungi:
+_Fungi:_
 
-Cacti:
+_Cacti:_
 
-Grott:
+_Grott:_
 
-Chorus Moths:
+_Chorus Moths:_
