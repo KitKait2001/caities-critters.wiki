@@ -21,6 +21,6 @@ _Fungi:_ https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Fung
 
 _Cacti:_ https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Cacti
 
-_Grott:_
+_Grott:_ https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Grott
 
 _Chorus Moths:_
