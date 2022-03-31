@@ -4,20 +4,20 @@ Here you can find information all about the Caitie's Critters Mod!
 
 **Info about the Critters:**
 
-_**Bungles:**_
+Bungles:
 
-_**Antians:**_
+Antians:
 
-_**Furis and Yetis:**_
+Furis and Yetis:
 
-_**Muffles:**_
+Muffles:
 
-_**Netherling:**_
+Netherling:
 
-_**Fungi:**_
+Fungi:
 
-_**Cacti:**_
+Cacti:
 
-_**Grott:**_
+Grott:
 
-_**Chorus Moths:**_
+Chorus Moths:
