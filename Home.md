@@ -6,7 +6,7 @@ Here you can find information all about the Caitie's Critters Mod!
 
 Bungles: https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Bungles
 
-Antians:
+Antians: https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Antians
 
 Furis and Yetis:
 
