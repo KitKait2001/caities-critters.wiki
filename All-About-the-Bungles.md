@@ -1,5 +1,7 @@
 _**The Bungles:**_
 
+![bungle_update_logo](https://user-images.githubusercontent.com/102762271/161137780-85428d5c-2b88-490a-a0f0-e6783569d217.png)
+
 These Hunter-Gatherers live in the Savanna biome, along with their tents and tepees scattered across the land. They live off the land, occasionally hunting animals with their spears and gathering items for themselves. Some say their ancient tribes hold many secrets...
 
 _Stealing:_
