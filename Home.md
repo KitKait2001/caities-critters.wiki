@@ -23,4 +23,4 @@ _Cacti:_ https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Cact
 
 _Grott:_ https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Grott
 
-_Chorus Moths:_
+_Chorus Moths:_ https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Chorus-Moths
