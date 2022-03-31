@@ -11,7 +11,7 @@ Bungles: https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Bung
 
 Antians: https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Antians
 
-Furis and Yetis:
+Furis and Yetis: https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Furis
 
 Muffles:
 
