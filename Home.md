@@ -4,7 +4,7 @@ Here you can find information all about the Caitie's Critters Mod!
 
 **Info about the Critters:**
 
-Bungles:
+Bungles: https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Bungles
 
 Antians:
 
