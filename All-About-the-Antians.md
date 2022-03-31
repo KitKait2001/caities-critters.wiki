@@ -22,6 +22,9 @@ Eggs laid or placed by a tamed adult Antian will hatch tamed Larvae and ignore t
 
 **Antian Nests**
 
+Antian Nests are new structures that spawn within the Badlands and Jungles. They are shaped like an anthill, and are full of wild Antians and their larvae. It is made up of coarse and rooted dirt, as well as Nesting Soil. It has a total of three chests. One is a double chest full of food, and the second and third are hidden within the nest.
 
 
 **Nesting Soil**
+
+Nesting soil is a new block added by the Mod. It can only be obtained within Antian Nests. It looks like the dirt block, but it is a darker, reddish brown color. It is also rich with nutrients, so you can place any crop on them, _without needing water or to till it with a hoe._ And this includes sugar cane. It is perfect for farming!
