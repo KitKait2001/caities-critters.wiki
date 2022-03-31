@@ -4,7 +4,7 @@ _**The Chorus Moths**_
 
 Chorus moths are beautiful insects that dwell in the outskirts of The End, near the Chorus trees. They are mostly a creature to fill The End with more ambience and don't really interact with the player, but if you hold chorus fruit in your hand, they will follow you!
 
-_Chorus Caterpillar_
+_Chorus Caterpillars:_
 
 Chorus Caterpillars are the larvae version of Chorus Moths that are found infesting chorus plants. They are animated items that have a chance to drop from chorus plants. They can also be consumed, and give the player the slow-falling potion effect for a short amount of time. It is very useful when venturing off into the end islands for the first time!
 
