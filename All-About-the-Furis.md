@@ -1,4 +1,4 @@
-**The Furis (And Yetis):**
+_**The Furis (And Yetis):**_
 ![yeti_and_furicub](https://user-images.githubusercontent.com/102762271/161154363-d70ba750-abb2-4906-a70d-aa63f3def994.png)
 
 The Furis wander within snowy, barren lands. They live in packs, and when a full moon rises, well, I would stay away from them for a while...
