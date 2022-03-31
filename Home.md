@@ -19,7 +19,7 @@ _Netherling:_ https://github.com/KitKait2001/caities-critters/wiki/All-About-the
 
 _Fungi:_ https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Fungi
 
-_Cacti:_
+_Cacti:_ https://github.com/KitKait2001/caities-critters/wiki/All-About-the-Cacti
 
 _Grott:_
 
