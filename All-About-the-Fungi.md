@@ -6,3 +6,4 @@ Fungi are mushroom creatures that reside within Dark Forests and the Mushroom Is
 
 There are two types of Fungis: red and brown. The two cannot cross breed, but their spores (babies) have a fifty-fifty chance to become either red or brown Fungis. They eat rotten flesh and fermented spider eyes. because, mushrooms. You cannot tame Fungis, but they will follow you if you hold their favorite foods.
 
+_**There will be further updates to this critter coming soon.**_
